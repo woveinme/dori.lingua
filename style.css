@@ -492,7 +492,7 @@ body{
 }
 
 .price{
-    font-size:68px;
+    font-size:48px;
     color:#c8a24a;
     font-weight:700;
     margin-top:25px;
@@ -902,11 +902,11 @@ html {
     }
 }
 
-
+@media (max-width: 768px){
 .review-nav {
     display: flex;
     justify-content: center;
-    gap: 16px;
+    gap: 12px;
     margin-top: 20px;
 }
 
@@ -916,18 +916,13 @@ html {
     height: 44px;
     border: none;
     border-radius: 50%;
-    background: rgba(212, 163, 64, 0.15);
-    color: #d4a340;
-    font-size: 22px;
+    background: #c8a24a;
+    color: #1f1414;
+    font-size: 20px;
+    font-weight: bold;
     cursor: pointer;
-    transition: all 0.3s ease;
 }
 
-.review-prev:hover,
-.review-next:hover {
-    background: #d4a340;
-    color: #fff;
-}
 
 .review-slide {
     display: none;
@@ -935,4 +930,14 @@ html {
 
 .review-slide.active {
     display: block;
+}
+
+.back-to-top {
+    display: none !important;
+}}
+
+@media (max-width: 768px) {
+    .price {
+        font-size: 60px;
+    }
 }
