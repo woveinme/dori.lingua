@@ -934,7 +934,7 @@ html {
 }
 
 .back-to-top {
-    display: none !important;
+    display: flex;
 }}
 
 @media (max-width: 768px) {
