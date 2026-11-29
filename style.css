@@ -939,5 +939,6 @@ html {
 @media (max-width: 768px) {
     .price {
         font-size: 48px;
+        line-height: 1;
     }
 }
