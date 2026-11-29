@@ -18,6 +18,9 @@ const dots = document.querySelectorAll('.dot');
 
     let current = 0;
 
+const prevBtn = document.querySelector('.review-prev');
+const nextBtn = document.querySelector('.review-next');
+
 if (slides.length) {
 
     setInterval(() => {
@@ -42,36 +45,24 @@ document.querySelectorAll(".item").forEach(item => {
         item.classList.toggle("active");
     });
 });
-let startX = 0;
 
 
-const reviewsSection = document.querySelector('.review-slide.active');
-console.log(reviewsSection);
+function showReview(index) {
+    slides[current].classList.remove('active');
+    dots[current].classList.remove('active');
 
-if (reviewsSection && slides.length) {
-    let startX = 0;
+    current = index;
 
-    reviewsSection.addEventListener('touchstart', e => {
-        startX = e.changedTouches[0].screenX;
-    });
-
-    reviewsSection.addEventListener('touchend', e => {
-        const endX = e.changedTouches[0].screenX;
-        const diff = startX - endX;
-
-        if (Math.abs(diff) > 50) {
-
-            slides[current].classList.remove('active');
-            dots[current].classList.remove('active');
-
-            if (diff > 0) {
-                current = (current + 1) % slides.length;
-            } else {
-                current = (current - 1 + slides.length) % slides.length;
-            }
-
-            slides[current].classList.add('active');
-            dots[current].classList.add('active');
-        }
-    });
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
 }
+
+nextBtn.addEventListener('click', () => {
+    let next = (current + 1) % slides.length;
+    showReview(next);
+});
+
+prevBtn.addEventListener('click', () => {
+    let prev = (current - 1 + slides.length) % slides.length;
+    showReview(prev);
+});
