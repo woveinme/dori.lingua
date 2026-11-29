@@ -932,10 +932,7 @@ html {
 .review-slide.active {
     display: block;
 }
-
-.back-to-top {
-    display: flex;
-}}
+}
 
 @media (max-width: 768px) {
     .price {
