@@ -45,7 +45,7 @@ document.querySelectorAll(".item").forEach(item => {
 let startX = 0;
 
 
-const reviewsSection = document.querySelector('.review-slider');
+const reviewsSection = document.querySelector('.review-slide.active');
 console.log(reviewsSection);
 
 if (reviewsSection && slides.length) {
