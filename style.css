@@ -492,10 +492,11 @@ body{
 }
 
 .price{
-    font-size:48px;
+    font-size:48px !important;
     color:#c8a24a;
     font-weight:700;
     margin-top:25px;
+    line-height:1;
 }
 
 .lesson-price{
