@@ -932,3 +932,6 @@ html {
         margin-bottom: 30px;
     }
 }
+.review-slider {
+    touch-action: pan-y;
+}
